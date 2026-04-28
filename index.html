@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="imagem/perfil.png">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Bomter</title>
+</head>
+<body onload="carregarSite()">
+    <nav id="menu">
+        <p style="color: white;position: absolute;top:10px;left: 10px; font-size: 30px; font-family: Arial, Helvetica, sans-serif;"
+        >Bomter</p>
+        <div class="boxmenu">
+            <h1 class="frase">Aprenda a escrever mais rápido <br> com este site, no computador e no celular.</h1>
+            <div class="boxBotao">
+                <button id="botãoDeIniciar" onclick="jogoinicia()">começar</button>
+            </div>
+        </div>
+    </nav>
+    <main id="Jogo">
+        <button onclick="carregarSite()" class="volta"><</button>
+        <button class="tutorial" onclick="Tutorial()">Tutorial</button>
+        <p id="ponto"></p>
+        <ul id="listaDepx">
+        </ul>
+        <p id="palavra"></p>
+        <div class="box">
+            <input type="text" id="inputEscrever">
+            <button id="botãoOK">OK</button>
+        </div>
+        <div class="boxMessagem">
+            <p id="mess"></p>
+        </div>
+        <div class="bombam">
+            <img src="imagem/lv_0_20260425094947.png" class="imgBomba"alt="bomba">
+            <p id="contado"></p>
+        </div>
+        <h2 id="recorde"></h2>
+    </main>
+    <div id="telaperteu">
+        <div class="telaDePerteu">
+            <h1 class="voceperteu">você perdeu</h1>
+            <p id="pontuacao">Pontução:</p>
+            <p id="pacert">Palavras acertado:</p>
+            <p id="paerr">Palavras erradas:</p>
+            <p id="tepRe">Recorde:</p>
+            <div class="boxbb">
+                <button class="botRE" onclick="jogoinicia()">Reinicia</button>
+            </div>
+        </div>
+    </div>
+    <div id="telaDeTutorial">
+        <button class="voltaParaOjogo" onclick="jogoinicia()"><</button>
+        <div class="boxtutorial">
+            <h1 class="textTutoria">Tutorial</h1>
+            <p class="passo1">PASSO 1: Entre no site e aperte o <span style="color: white;">botão começar.</span></p>
+            <img src="imagem/botãocome.jpg" alt="botão de começar" class="imgBoc">
+            <p class="passo2">PASSO 2: Escreva a palavra de cima no <span style="color: white;">campo de input </span>antes que o tempo da bomba acabe. Para confirmar, aperte o <span style="color: white;">botão OK</span> ou a <span style="color: white;">tecla Enter.</span></p>
+            <img src="imagem/escrevernoinout.jpg" alt="dnn" class="imginp">
+            <p class="passo3">PASSO 3: Para ganhar pontos, você precisa acertar <span style="color: white;">5 palavras.</span></p>
+            <img src="imagem/ponto1.jpg" alt="ponto 1" class="imgponto">
+            <p class="passo4">PASSO 4: Toda vez que você <span style="color: white;">ganha um ponto</span>, o tempo da <span style="color: white;">bomba reinicia.</span></p>
+            <p class="passo5">PASSO 5: E, se você ganhar <span style="color: white;">muitos pontos</span>, o tempo da <span style="color: white;">bomba diminui.</span>"</p>
+            <p class="apoia">APOIA PROJETO</p>
+            <img src="imagem/grcode.jpg" class="grcode" alt="Chave pix:6b55101a-ef13-4796-b1d1-ef045d4792c0">
+            <p class="chavePix">Chave pix:6b55101a-ef13-4796-b1b1-ef045d4792c0</p>
+            <button onclick="copiar()" class="botaoCopiar">Copiar</button>
+            <p class="texto">Você gostaria de apoiar este projeto?<br>
+            Com sua ajuda, posso melhorar e evoluir o jogo cada vez mais.<br>
+            Com qual valor você gostaria de ajudar?🤗.</p>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
